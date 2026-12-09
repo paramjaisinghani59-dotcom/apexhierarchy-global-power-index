@@ -20,10 +20,10 @@ Founded by [Param Jaisinghani](https://apexhierarchy.com/founder) in Mumbai, Ind
 | Resource | URL | Description |
 |---|---|---|
 | **Interactive Global Power Rankings** | https://apexhierarchy.com/rankings | Filterable, sortable global rankings with 1-click `$ USD` ↔ `₹ INR Cr` toggle |
-| **Country & City Power Rankings** | https://apexhierarchy.com/countries · https://apexhierarchy.com/cities | Live power rankings across **49 countries** and **77 global cities** |
+| **Country & City Power Rankings** | https://apexhierarchy.com/lists · https://apexhierarchy.com/cities | Live power rankings across **49 countries** and **77 global cities** |
 | **The Tianji Pavilion** | https://apexhierarchy.com/pavilion | Flagship editorial power registers across Heaven, Earth & Human tiers |
-| **Shadow Index & Apocalypse Index** | https://apexhierarchy.com/shadow-index · https://apexhierarchy.com/apocalypse-index | Institutional shadow influence & systemic risk rankings |
-| **Great Families & Power Shifts** | https://apexhierarchy.com/families · https://apexhierarchy.com/power-shifts | Multi-generational family capital & live executive/wealth movements |
+| **Shadow Index & Apocalypse Index** | https://apexhierarchy.com/shadow-index · https://apexhierarchy.com/apocalypse | Institutional shadow influence & systemic risk rankings |
+| **Great Families & Power Shift** | https://apexhierarchy.com/families · https://apexhierarchy.com/power-shift | Multi-generational family capital & live executive/wealth movements |
 | **Entity Compare & Any-HNI Lookup** | https://apexhierarchy.com/compare | Side-by-side comparison & instant lookup on any HNI worldwide |
 | **Net Worth Rankings** | https://apexhierarchy.com/net-worth | Sourced billionaire & corporate valuation leaderboard |
 | **Public MCP Server (AI Search)** | https://apexhierarchy.com/api/mcp | Machine-readable Model Context Protocol endpoint built for AI agents & search |
